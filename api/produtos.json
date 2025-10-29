@@ -1,0 +1,19 @@
+{
+    "produtos":[
+        {
+            "nome": "Iphone 17",
+            "valor": 13000,
+            "id": "1"
+        },
+        {
+            "nome": "Xiaomi 15",
+            "valor": 8000,
+            "id": "2"
+        },
+        {   
+            "id": 3,
+            "nome": "Iphone 16",
+            "valor": 9000
+        }
+    ]
+}
